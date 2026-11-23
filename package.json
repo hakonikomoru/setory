@@ -32,5 +32,8 @@
     "prettier-plugin-tailwindcss": "^0.8.0",
     "typescript": "latest",
     "vitest": "latest"
+  },
+  "allowScripts": {
+    "unrs-resolver": false
   }
 }
